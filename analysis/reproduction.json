@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "byte_identical": {
+    "primary": true,
+    "secondary": true
+  },
+  "sealed_files": 13,
+  "no_model_calls": true
+}

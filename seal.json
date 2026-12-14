@@ -1,0 +1,15 @@
+{
+  "PROTOCOL.md": "52452e45582b8e95743a83080661588d2b64996e9db5a131960baebe1136b02f",
+  "requirements.txt": "0afac91188a92dc350ba78ee9edf1fee6acba9c8e8c680dc1ff9fb304107da58",
+  "build_cohort.py": "9b8e085c4665189e5ee7b15676fbee4c442f30755fd044cd5d937413492989cf",
+  "source_loader.py": "d2ddb908a03b8c8ac6b774354f82efe4eae341883b68db3e80dee93162d85666",
+  "repair.py": "6cb74382e1c41b5feaabbe09f289fd63665d206f5b0c985ee978368504280790",
+  "study.py": "3cbd6e2bd9a2a1cba2a09a438987099d0211ca6446a43e10d14a355fb4f8fd1d",
+  "check.py": "3140702d636fd2fc1745ccdb0d3356978e8e26b6620bf8b312cafd7ebc6cf6c5",
+  "data/cohort.json": "ddc448cd6518e05ea3cf85f3c43248bb27c0de6505816e370e825265300cc4e5",
+  "data/pregenerated.json": "a19929b2bbd07488103cbb6f10f5c76a50cb77f60f3a83fb56f9cc3e270c5333",
+  "data/selection.json": "649c8f56b1f9fae99ebf66d279b92b560d5878c6b11d3ed0fa4cb0a69423e72c",
+  "data/ATTRIBUTION.md": "8b8f5fdb4ae82f56c92fbbf56bfab070e092c8c465af5f0fc091c914e0583958",
+  "upstream/LICENSE": "75486ea0af9309140ca6e2c401d7e67bea8f4892344e5707f6394dc5e83dfc44",
+  "upstream/generate_mutants.py": "e13a0322b77f7593d14cf08a59fe178843ed21e90d5a7f96e309be28950d257c"
+}

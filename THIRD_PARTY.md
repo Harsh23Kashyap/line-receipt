@@ -1,0 +1,7 @@
+# Source and notices
+
+The selected input programs and supplied variants originate in the released artifact https://doi.org/10.5281/zenodo.18803969, accompanying Haroon et al., arXiv2504.04372v4. Artifact metadata declares CC BY 4.0; its helper software has a bundled MIT license, retained in upstream/LICENSE. Neither statement replaces notices inside benchmark programs.
+
+Original source strings, including their author, copyright and license notices, remain in data/cohort.json and data/pregenerated.json. Diagnostic transformed strings in analysis/primary.json are generated solely by inserting the documented comment strings into those source strings; transformations and source hashes are recorded per row. These are research benchmark copies, not a claim to own or relicense the underlying programs. Some programs identify GPLv3, LGPLv3, BSD-style or MIT terms; GPLv3, LGPLv3 and CC BY 4.0 texts are retained in third_party/. Existing program-specific notices remain authoritative for their respective files. The site data retains the complete selected original code, rather than removing attribution from the excerpt shown on screen.
+
+The archived helper is preserved unchanged in upstream/generate_mutants.py with its software license. Authored repair, analyses and review interface are separate. The private downloaded archive, its bundled Git history, credentials, research planning and paper PDF are excluded from publication. No endorsement by the paper's authors is implied.

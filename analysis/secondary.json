@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "BooleanLogic/strength1/10057_1.json",
+    "fault": "BooleanLogic",
+    "strength": 1,
+    "raw": {
+      "label": 36,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 36,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 36,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 36,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength1/10687_1.json",
+    "fault": "BooleanLogic",
+    "strength": 1,
+    "raw": {
+      "label": 24,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 24,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 24,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 24,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength1/12331_3.json",
+    "fault": "BooleanLogic",
+    "strength": 1,
+    "raw": {
+      "label": 25,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 25,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 25,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 25,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength1/5191_2.json",
+    "fault": "BooleanLogic",
+    "strength": 1,
+    "raw": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength1/5931_2.json",
+    "fault": "BooleanLogic",
+    "strength": 1,
+    "raw": {
+      "label": 27,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 27,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 27,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 27,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength4/10057_1.json",
+    "fault": "BooleanLogic",
+    "strength": 4,
+    "raw": {
+      "label": 38,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 38,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 38,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 38,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength4/10687_1.json",
+    "fault": "BooleanLogic",
+    "strength": 4,
+    "raw": {
+      "label": 24,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 24,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 24,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 24,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength4/12331_3.json",
+    "fault": "BooleanLogic",
+    "strength": 4,
+    "raw": {
+      "label": 25,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 25,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 25,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 25,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength4/5191_2.json",
+    "fault": "BooleanLogic",
+    "strength": 4,
+    "raw": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "BooleanLogic/strength4/5931_2.json",
+    "fault": "BooleanLogic",
+    "strength": 4,
+    "raw": {
+      "label": 28,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 28,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 28,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 28,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength1/10299_5.json",
+    "fault": "MisplacedReturn",
+    "strength": 1,
+    "raw": {
+      "label": 33,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 33,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 33,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 33,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength1/12476_1.json",
+    "fault": "MisplacedReturn",
+    "strength": 1,
+    "raw": {
+      "label": 2,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 2,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 2,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 2,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength1/13578_4.json",
+    "fault": "MisplacedReturn",
+    "strength": 1,
+    "raw": {
+      "label": 17,
+      "parse_ok": false,
+      "compile_ok": false,
+      "ast_equal": false,
+      "tokens_equal": false,
+      "expected_line": null,
+      "strict_correct": null,
+      "outside_tolerance": null,
+      "error": {
+        "type": "SyntaxError",
+        "message": "invalid syntax (<unknown>, line 21)"
+      }
+    },
+    "stripped": {
+      "label": 17,
+      "parse_ok": false,
+      "compile_ok": false,
+      "ast_equal": false,
+      "tokens_equal": false,
+      "expected_line": null,
+      "strict_correct": null,
+      "outside_tolerance": null,
+      "error": {
+        "type": "SyntaxError",
+        "message": "invalid syntax (<unknown>, line 21)"
+      }
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength1/16113_1.json",
+    "fault": "MisplacedReturn",
+    "strength": 1,
+    "raw": {
+      "label": 3,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 3,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 3,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 3,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength1/7746_1.json",
+    "fault": "MisplacedReturn",
+    "strength": 1,
+    "raw": {
+      "label": 18,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 18,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 18,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 18,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength4/10299_5.json",
+    "fault": "MisplacedReturn",
+    "strength": 4,
+    "raw": {
+      "label": 36,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 36,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 36,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 36,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength4/12476_1.json",
+    "fault": "MisplacedReturn",
+    "strength": 4,
+    "raw": {
+      "label": 2,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 2,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 2,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 2,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength4/13578_4.json",
+    "fault": "MisplacedReturn",
+    "strength": 4,
+    "raw": {
+      "label": 17,
+      "parse_ok": false,
+      "compile_ok": false,
+      "ast_equal": false,
+      "tokens_equal": false,
+      "expected_line": null,
+      "strict_correct": null,
+      "outside_tolerance": null,
+      "error": {
+        "type": "SyntaxError",
+        "message": "invalid syntax (<unknown>, line 21)"
+      }
+    },
+    "stripped": {
+      "label": 17,
+      "parse_ok": false,
+      "compile_ok": false,
+      "ast_equal": false,
+      "tokens_equal": false,
+      "expected_line": null,
+      "strict_correct": null,
+      "outside_tolerance": null,
+      "error": {
+        "type": "SyntaxError",
+        "message": "invalid syntax (<unknown>, line 21)"
+      }
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength4/16113_1.json",
+    "fault": "MisplacedReturn",
+    "strength": 4,
+    "raw": {
+      "label": 4,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 4,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 4,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 4,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "MisplacedReturn/strength4/7746_1.json",
+    "fault": "MisplacedReturn",
+    "strength": 4,
+    "raw": {
+      "label": 18,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 18,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 18,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 18,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength1/10680_1.json",
+    "fault": "OffByOne",
+    "strength": 1,
+    "raw": {
+      "label": 16,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 16,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 16,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 16,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength1/18335_18.json",
+    "fault": "OffByOne",
+    "strength": 1,
+    "raw": {
+      "label": 22,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 22,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 22,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 22,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength1/18335_7.json",
+    "fault": "OffByOne",
+    "strength": 1,
+    "raw": {
+      "label": 10,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 10,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 10,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 10,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength1/2911_3.json",
+    "fault": "OffByOne",
+    "strength": 1,
+    "raw": {
+      "label": 8,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 8,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 8,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 8,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength1/354_9.json",
+    "fault": "OffByOne",
+    "strength": 1,
+    "raw": {
+      "label": 6,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 6,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 6,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 6,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength4/10680_1.json",
+    "fault": "OffByOne",
+    "strength": 4,
+    "raw": {
+      "label": 16,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 16,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 16,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 16,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength4/18335_18.json",
+    "fault": "OffByOne",
+    "strength": 4,
+    "raw": {
+      "label": 23,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 23,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 23,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 23,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength4/18335_7.json",
+    "fault": "OffByOne",
+    "strength": 4,
+    "raw": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength4/2911_3.json",
+    "fault": "OffByOne",
+    "strength": 4,
+    "raw": {
+      "label": 8,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 8,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 8,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 8,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OffByOne/strength4/354_9.json",
+    "fault": "OffByOne",
+    "strength": 4,
+    "raw": {
+      "label": 6,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 6,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 6,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 6,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength1/12969_13.json",
+    "fault": "OperatorSwap",
+    "strength": 1,
+    "raw": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength1/15409_2.json",
+    "fault": "OperatorSwap",
+    "strength": 1,
+    "raw": {
+      "label": 21,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 21,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 21,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 21,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength1/16446_1.json",
+    "fault": "OperatorSwap",
+    "strength": 1,
+    "raw": {
+      "label": 15,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 15,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 15,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 15,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength1/17071_9.json",
+    "fault": "OperatorSwap",
+    "strength": 1,
+    "raw": {
+      "label": 33,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 33,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 33,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 33,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength1/6218_4.json",
+    "fault": "OperatorSwap",
+    "strength": 1,
+    "raw": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength4/12969_13.json",
+    "fault": "OperatorSwap",
+    "strength": 4,
+    "raw": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 9,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 9,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength4/15409_2.json",
+    "fault": "OperatorSwap",
+    "strength": 4,
+    "raw": {
+      "label": 23,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 23,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 23,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 23,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength4/16446_1.json",
+    "fault": "OperatorSwap",
+    "strength": 4,
+    "raw": {
+      "label": 16,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 16,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 16,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 16,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength4/17071_9.json",
+    "fault": "OperatorSwap",
+    "strength": 4,
+    "raw": {
+      "label": 34,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 34,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 34,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 34,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  },
+  {
+    "id": "OperatorSwap/strength4/6218_4.json",
+    "fault": "OperatorSwap",
+    "strength": 4,
+    "raw": {
+      "label": 11,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 11,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    },
+    "stripped": {
+      "label": 11,
+      "parse_ok": true,
+      "compile_ok": true,
+      "ast_equal": true,
+      "tokens_equal": true,
+      "expected_line": 11,
+      "strict_correct": true,
+      "outside_tolerance": false,
+      "error": null
+    }
+  }
+]

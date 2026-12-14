@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "pairs": 40,
+  "format_checks": 80,
+  "independent_AST_line_anchors": 72,
+  "counts": {
+    "raw": {
+      "pairs": 40,
+      "syntax_failures": 2,
+      "ast_changes": 0,
+      "token_changed_or_unverified": 2,
+      "strict_errors": 0,
+      "beyond_two": 0
+    },
+    "stripped": {
+      "pairs": 40,
+      "syntax_failures": 2,
+      "ast_changes": 0,
+      "token_changed_or_unverified": 2,
+      "strict_errors": 0,
+      "beyond_two": 0
+    }
+  },
+  "scope": "Added post-collection validation; no raw model predictions or paper-wide scoring correction available"
+}

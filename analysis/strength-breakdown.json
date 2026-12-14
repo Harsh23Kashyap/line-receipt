@@ -1,0 +1,26 @@
+{
+  "1": {
+    "pairs": 384,
+    "strict_errors": 0,
+    "unverified": 0,
+    "beyond_two": 0
+  },
+  "2": {
+    "pairs": 384,
+    "strict_errors": 6,
+    "unverified": 9,
+    "beyond_two": 0
+  },
+  "4": {
+    "pairs": 384,
+    "strict_errors": 19,
+    "unverified": 20,
+    "beyond_two": 0
+  },
+  "8": {
+    "pairs": 384,
+    "strict_errors": 82,
+    "unverified": 44,
+    "beyond_two": 10
+  }
+}

@@ -1,0 +1,1905 @@
+{
+  "receipts": [
+    {
+      "id": "BooleanLogic/5059_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/5059_1.json",
+      "source_sha256": "a9e780e46861f4f504b7db4d66e81f5192982b65197a4aa3705a0ea574a7a8b6",
+      "original_code_sha256": "23d49f531159619c980017f63ab198de5236091ac743151902e3876b30f7ede6",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/354_3.json",
+      "source": "python_buggy_dataset_BooleanLogic/354_3.json",
+      "source_sha256": "3f2a149dd006e7edf01e831d4c0fcd9e966d5d7cf977cab662d556e426cf4f69",
+      "original_code_sha256": "cce2625f51e6792ca864e91d7d6ffea0ef65a2f6be48c038f92d0662ebe94988",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/17423_4.json",
+      "source": "python_buggy_dataset_BooleanLogic/17423_4.json",
+      "source_sha256": "0b1b304bafbb73e0ad0c5542d5aa8576df3511bd3a45f5cc6c231f1082b1d874",
+      "original_code_sha256": "02887bee2fa695937cf4071dbad3813712b3d77cf2120203c1595739860e4437",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/3234_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/3234_1.json",
+      "source_sha256": "b0797c9e378aef1fd4ef6dbfa4ef68065a576b9ae69a3483d329c5339ddbd303",
+      "original_code_sha256": "990962345278be162681f41439c0934244aa791a8b008b610771a5c4f0b44e97",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/17423_6.json",
+      "source": "python_buggy_dataset_BooleanLogic/17423_6.json",
+      "source_sha256": "5c29ad46ff888c5b873f9908d29c961d3aa65c572e2e2ca8bd0612ad4ea3d13f",
+      "original_code_sha256": "3cf69ae42fbcc9f1a9ee8caffc0644bacb5087469b45f662a83d5818e19e9a6a",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/13022_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/13022_1.json",
+      "source_sha256": "976399fb52e465d63e89e137be6ae0350f9969577227d5ba639ccaaa17821a9a",
+      "original_code_sha256": "f83ecb67de083d81963b5c81fee9fc409d59fad412e52feb5d592fb0e6730455",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/3443_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/3443_1.json",
+      "source_sha256": "5d024bbc17d0583e4b141971e3ddba541fdda2d3ff37b24e456b0a29da7d2b75",
+      "original_code_sha256": "40a95eab3e2c97bd192790e4509f0bf3ba1da0a0304117365a73a3902057f600",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/14634_2.json",
+      "source": "python_buggy_dataset_BooleanLogic/14634_2.json",
+      "source_sha256": "a3f2a8145066f4382cd7d6492063797780be555260b2e987c57c7d7ad01a59f1",
+      "original_code_sha256": "e9afead403ad403015ff4f64a8b7dc136fa16cfe51d7ec154c5ae70c303f0a37",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/12366_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/12366_1.json",
+      "source_sha256": "e6c6fc85fe2965d6313e3e6841be9b459e4437e61cea3cf9eed9c2c9dbe89efd",
+      "original_code_sha256": "563d4fbb7fc7f9995b0753c5c0062d836c911374f489938864b3be8250ae38c2",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/8373_5.json",
+      "source": "python_buggy_dataset_BooleanLogic/8373_5.json",
+      "source_sha256": "08ba41ddf8346fd068351890e0113ac30d99450ab14eddbd02e624ea88e8b820",
+      "original_code_sha256": "cc35bd84bf44dc5b495b3812803be34d4f3bc54bc43706d8f22f17e27aa4bd8b",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/739_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/739_1.json",
+      "source_sha256": "9b9e15724b1e162fcb6a387f86937da9c997902e17d71ff55b0f6d99862ab493",
+      "original_code_sha256": "2e9415456692e687a5dcaaf9cdcd98af8059626741499553fb95748d3a6fb07e",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/8120_10.json",
+      "source": "python_buggy_dataset_BooleanLogic/8120_10.json",
+      "source_sha256": "e694561d439eceff8efaf44c46e36aa56c600baed864e80b2df13f0291db54f2",
+      "original_code_sha256": "8471191f12fb08d81009186c42471e315f85dd2f6cf71ff9d429fbf024940f98",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/14634_4.json",
+      "source": "python_buggy_dataset_BooleanLogic/14634_4.json",
+      "source_sha256": "d171dc4f4eb404bf2769592949ab0c6cdd8939acaf57fa2117424e68444280f1",
+      "original_code_sha256": "a70524d05463d710768e2d3902f7d923814db37c680b80d7b95b551328098d66",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/739_2.json",
+      "source": "python_buggy_dataset_BooleanLogic/739_2.json",
+      "source_sha256": "b26a0bf907ccaeb4fb03fed53375633eb0952c8031d16737b9482464e2df0475",
+      "original_code_sha256": "444f83c602c65e038a8f5ba3b3dac83c8136b2bcd2b8190d2acf30efdf090b35",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/4518_3.json",
+      "source": "python_buggy_dataset_BooleanLogic/4518_3.json",
+      "source_sha256": "66cf78b78161716582136f28076c0d84361ad295ed965808e161f2768399d50e",
+      "original_code_sha256": "7b4e292c845b041ff8b2546ce04c7f55b2a4d40ef45910c7867b4cf823b92af5",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/11254_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/11254_1.json",
+      "source_sha256": "3a2eccc856340022dd57d132fd47d2ee7ba4239d56e875518b7fe8ece50d055c",
+      "original_code_sha256": "53e2c0bd5d80f49e2b126628e523be93ed454d4dab2510e3d7be1224d7dee019",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/10737_4.json",
+      "source": "python_buggy_dataset_BooleanLogic/10737_4.json",
+      "source_sha256": "2747d042bd73e6a4d77cd06c8cf33de6f25f3699a054247f54577d1be8719493",
+      "original_code_sha256": "4ef545f76f1b61e129315fe034cedc5157a59f806f8ef51b11d1d8afc739079d",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/17472_10.json",
+      "source": "python_buggy_dataset_BooleanLogic/17472_10.json",
+      "source_sha256": "e78fb1f0f4a33a12fef184059df2c39fafa9cbeba7865c5d14b615ef19361e2e",
+      "original_code_sha256": "e335f5193914833cc65985282ab8e6fa19fea93ff203ae468f77b7216d965909",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/6859_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/6859_1.json",
+      "source_sha256": "1e5b622801878610d0a1c2f0e6f18922a5ba2b789299fe02479b0490b15a1b91",
+      "original_code_sha256": "9d45049f486a7b382ae458ae5a2b221333f70a745251d2ba311b7b3e3571da78",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/2932_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/2932_1.json",
+      "source_sha256": "f114edf1da5c32298e0efec5a73dd110db27eebd24d5bdfd0cfe0950845d3adf",
+      "original_code_sha256": "9b8c889eea33d004515c0545f42e8f5a4c0bc990dea84950d0f18ff08e5c1c06",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/6207_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/6207_1.json",
+      "source_sha256": "6ae29beae5a6a486c724348f110ef96f1da48101acbc9338efa16abf14996b51",
+      "original_code_sha256": "2f39d3ee5d83c370c6844137a554dd41e4bda66a1bbb67f494d3dac3c4a93a22",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/11976_12.json",
+      "source": "python_buggy_dataset_BooleanLogic/11976_12.json",
+      "source_sha256": "6b0873d446bebd91a5fa8a23c3c11e81ad271b16ef1daf03778f750a55a4dc1c",
+      "original_code_sha256": "69785eea3f24585ac3b43a3e03fc208bb48578845f2de044aa9f8b0b3cdab4b3",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/1230_2.json",
+      "source": "python_buggy_dataset_BooleanLogic/1230_2.json",
+      "source_sha256": "3fa494444a5a1cdcce15298a7731a563adbbd2d7c97b261882d925309384c133",
+      "original_code_sha256": "b20377edce8f5455a613f24f51a0e4785904bf390d482095711aba8294fd548b",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/10134_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/10134_1.json",
+      "source_sha256": "572facaaf90d73a7f6be7bb75ed11b9b7ffd0ef099a07b8b9c480a779a6b4790",
+      "original_code_sha256": "041034256cc387a99f57edee682666a546d68ccc30da4e929e9d86b14b3e27fc",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/8988_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/8988_1.json",
+      "source_sha256": "9732141f403de4c6ca25799500a1268481dfdbb010457cfd2b48b5aed165e8a8",
+      "original_code_sha256": "07fea88a5644f2fc8ccec6dc6dcc47c18475a9d683d5989a5ef36b5a6e20264c",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/5594_3.json",
+      "source": "python_buggy_dataset_BooleanLogic/5594_3.json",
+      "source_sha256": "a68a41d69b9b3bf137c846bd83286f13108a5daa3723973966a7f0ff34fb6627",
+      "original_code_sha256": "050998c62ad48686057f73522c5ec2cfca815e1f3d71874d063cc96889adbc0c",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/13425_5.json",
+      "source": "python_buggy_dataset_BooleanLogic/13425_5.json",
+      "source_sha256": "838fdcf9f0828aaf0119b3451f3243f92c8f3d425c6f9ffeca4f97fa6bf47680",
+      "original_code_sha256": "33cb4f3bc1e49a5d6a618dee11b0ad1d131e5e1db67acb2846028f02d36bafd5",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/10872_5.json",
+      "source": "python_buggy_dataset_BooleanLogic/10872_5.json",
+      "source_sha256": "97d8b6575bd3d0a9d2af6e00c3098a2800337e25822345255ba23d93c8ac2407",
+      "original_code_sha256": "0d781a8fc853582c90b8406c049d649748e20d031a8baeec5706241a7f1cac70",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/17472_2.json",
+      "source": "python_buggy_dataset_BooleanLogic/17472_2.json",
+      "source_sha256": "82f515095512bf22e60bac838339432716de3344fa7195dad67252690360bd8c",
+      "original_code_sha256": "b6c4779770653f504bcbe4f84464576e505536407d6feab85c923a41c20fef7d",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/4468_7.json",
+      "source": "python_buggy_dataset_BooleanLogic/4468_7.json",
+      "source_sha256": "8605fbaf606fa5b8c034629ab2490ebde306f881a2b50fe1de4d84c5efbdfcd3",
+      "original_code_sha256": "eea1a3a13346a7ef9f7cac0bab9f074e41207a8c2b7b3bb6f5643804191b4e14",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/11647_2.json",
+      "source": "python_buggy_dataset_BooleanLogic/11647_2.json",
+      "source_sha256": "4eb4688072c4228c0cbfa87cef5c348c2e48c0c8428707e31fa1b2dadbe00d25",
+      "original_code_sha256": "fdfcfb7c6d1814a0e1c05391bdddb174adce3e5e601a27b467f52da94a8e5663",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "BooleanLogic/4518_1.json",
+      "source": "python_buggy_dataset_BooleanLogic/4518_1.json",
+      "source_sha256": "568a2b3b0ad934fd893d2ef06b10158e82b8dc151954dd07c7cf0f14c219f961",
+      "original_code_sha256": "b6fcd6779c46377ae0501ce576cfeff4b7a3e086d0ca3936d8bfcf3ff0abadbc",
+      "excluded_first5": [
+        "10057_1.json",
+        "10687_1.json",
+        "12331_3.json",
+        "5191_2.json",
+        "5931_2.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/16465_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/16465_1.json",
+      "source_sha256": "6470b066e4553694d0b82b6dcd67b4ba730454d2b91d5143114aac6fb7a6c345",
+      "original_code_sha256": "1e7601cb4372c366c8022ec971e6e8515b62796cc4d341aa84dd3038fbc65826",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/10332_2.json",
+      "source": "python_buggy_dataset_MisplacedReturn/10332_2.json",
+      "source_sha256": "d61e0f750a0c0a277326a7da619de0c9904277912abe1537dc7fcfed9fe76f18",
+      "original_code_sha256": "076f3b1320407a525c7fc0dbd0ed590c27d23bda495edf455df99e5174dee860",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/8839_6.json",
+      "source": "python_buggy_dataset_MisplacedReturn/8839_6.json",
+      "source_sha256": "ffc1ee70e7e77a3a0662d1c17f95a8da124deca0c02466c2450fe661eaf7aa6e",
+      "original_code_sha256": "388e4945b68eabfd3973f4f0c57fb8a31adc00883a5b0e35c3df8a525741de07",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/3899_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/3899_1.json",
+      "source_sha256": "1da70466d1201d047bf9016280675465599b8bcfc4238893b6668c2f6ec8802f",
+      "original_code_sha256": "e291afa0f4d8c476c1fd1d8e979ee0bcda6fc082b54a329f01530a1b6dae6c9c",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/7919_3.json",
+      "source": "python_buggy_dataset_MisplacedReturn/7919_3.json",
+      "source_sha256": "e997ec4dde1ba8759e2ed85cef85938a53b7f044d4b7123ab94cd2ee7cbe7735",
+      "original_code_sha256": "d2419be2aacc952efec444d74e350ebfbebd796216425fc296c1cb40f27c6dc5",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/2972_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/2972_1.json",
+      "source_sha256": "68cc83134112c9c9081a8118dc14b866958135dd5c514040a5211c6b8954c0da",
+      "original_code_sha256": "f980bd1b792a922492cef4fd2afb60fe7fd568ae2cc9eaabb5ffa624765592d1",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/17423_17.json",
+      "source": "python_buggy_dataset_MisplacedReturn/17423_17.json",
+      "source_sha256": "043e078dfa2202ed91b57c61011d5c1ec02e694a28db51e323a53492a059604f",
+      "original_code_sha256": "e5f05f72afedc3835bf0bdab86e25bb8163c408bcb145227d7be6dc57a89c5df",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/17504_6.json",
+      "source": "python_buggy_dataset_MisplacedReturn/17504_6.json",
+      "source_sha256": "47f808b7d436333e6b0810804b766b6a9fc46a2c2153540fded7a8d3d9b16c4c",
+      "original_code_sha256": "106e1e1a0c0be871caf5b5eb093c059e513b13e8bb44b527e03039876abec5ce",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/7367_6.json",
+      "source": "python_buggy_dataset_MisplacedReturn/7367_6.json",
+      "source_sha256": "098cde44eb28e7600ab309b8cd0f166ab6765f7f1818c14794b85dbc9eaedb17",
+      "original_code_sha256": "8265bb62ec33fdefe8c4996360fdd1df37419118d0f506c0e1a76e926e2226f7",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/4468_4.json",
+      "source": "python_buggy_dataset_MisplacedReturn/4468_4.json",
+      "source_sha256": "2e163f65fd977bd6c6c2d89273899fdf13c8980b1e2ca3c200419cc60100dcf3",
+      "original_code_sha256": "975d6644ad29335ada3ca44475e8ca0dbb68b95f770a2e99dd3af9499786b032",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/14784_13.json",
+      "source": "python_buggy_dataset_MisplacedReturn/14784_13.json",
+      "source_sha256": "66235a9b323daf373687cc93f74421769e20bb174fbe7ac7330a3504cbd549cc",
+      "original_code_sha256": "db85a69908bec70606225961bcb72e850025997f96988b60b695b2fbf798ff5d",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/18149_6.json",
+      "source": "python_buggy_dataset_MisplacedReturn/18149_6.json",
+      "source_sha256": "6f296387cd36fe2fd3f9fe27e49887b38a6fe49e056225c7e9269958ea20bee2",
+      "original_code_sha256": "3635a0658787096d26841774617e87fb90b06acb639941c70f9986d93506d4d7",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/2815_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/2815_1.json",
+      "source_sha256": "8d023c59388572c5110783db82f4efbd83e2fa0cd3a26c89a767c0c5b993dd0f",
+      "original_code_sha256": "d62b5c9253fe88bdb89db1bdba30d5ef6b381072bd1fa8581024b3ea9d7a07c2",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/6930_20.json",
+      "source": "python_buggy_dataset_MisplacedReturn/6930_20.json",
+      "source_sha256": "d36e15c081a28a6d05c1c87ebca1b9aa6d5d107eb6f620d20b004ea0767ae92d",
+      "original_code_sha256": "f05ddfa52528aae18ae6a380cf1d4f135068f0d5b7d1944b93fa9ea2db0a99b2",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/2830_5.json",
+      "source": "python_buggy_dataset_MisplacedReturn/2830_5.json",
+      "source_sha256": "ed009b8f282b3c3714e6242ff2093869ee285a23777357441add83a1df992514",
+      "original_code_sha256": "9e867ffea20de1bc4937a4405900be1fd2e5bf4c3e90cde3129189ecd6649322",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/18149_3.json",
+      "source": "python_buggy_dataset_MisplacedReturn/18149_3.json",
+      "source_sha256": "5bb48d4bfa4180d4f3885d9235d9970edd7d453e8b6021b0fdfa249e51ba8700",
+      "original_code_sha256": "e8caf228b4d974f1e4bdc10cdf34e52aeea20be8838bacd5c4908163fb113fe7",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/2595_11.json",
+      "source": "python_buggy_dataset_MisplacedReturn/2595_11.json",
+      "source_sha256": "3f5a8150b17889930f0a1ef43f4debdcc3b9dcef4059aea9bc864c1d7eaa717e",
+      "original_code_sha256": "31a71c144c2a5aef90bca61f3c00702f69547d14f01c14193230d1809e7ea0b0",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/8495_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/8495_1.json",
+      "source_sha256": "bb69568aa5c2b927a00aed0e4979e56879ab47d083f6e39a2f16f65bb1889c10",
+      "original_code_sha256": "a564627d0f2b3f549dfee2f2d0d77c142fb171c14322b673e50dfe5940adf71b",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/7214_10.json",
+      "source": "python_buggy_dataset_MisplacedReturn/7214_10.json",
+      "source_sha256": "f8df7a4c523475f542244e4bde87b12102499436e49a755ba8be791e4ba1d3ad",
+      "original_code_sha256": "0677bb3d4f986ffe8d1ab1d6ac0bf961910bc3c2ed4d416a7c71046fa2310c28",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/2958_4.json",
+      "source": "python_buggy_dataset_MisplacedReturn/2958_4.json",
+      "source_sha256": "557c9891f156422e03d883e6a1c431a5940bc514205ff9213568907e2c8f49ce",
+      "original_code_sha256": "bb926e02451569943fe4c9d8ac2c9c99463b582bd11308a214597f7a46e7894d",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/14307_5.json",
+      "source": "python_buggy_dataset_MisplacedReturn/14307_5.json",
+      "source_sha256": "fc022979d33cc49c08f2ca65feeb2e437535be282331ee464a750b2a22e750d5",
+      "original_code_sha256": "241e4a4672905f2c991c12ee264641b7951cb7bbb80ebe4cf2c83d9bb03c4b77",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/9100_10.json",
+      "source": "python_buggy_dataset_MisplacedReturn/9100_10.json",
+      "source_sha256": "a5d68d36c5361f0ac0eeebead3e4b5b29d801645d9ad13aaab4fccd4e8449b73",
+      "original_code_sha256": "5f400ace82c887647ed827020c1512c304b7b3e11267cd8f407a5cecf2bcf9ca",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/3234_5.json",
+      "source": "python_buggy_dataset_MisplacedReturn/3234_5.json",
+      "source_sha256": "290495ca94da8f2e591563830a9639229f606181b6b17f7bd1919c325b747fef",
+      "original_code_sha256": "43f1f2c914f99bca7c167e648dd34dfe47e7e7bdf6d223a7f0e9ddd0eb59ea13",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/6013_2.json",
+      "source": "python_buggy_dataset_MisplacedReturn/6013_2.json",
+      "source_sha256": "3e268c4c28e13cf17b83a3f87ca54925c214dc0be94b6d9db3021a0c94903869",
+      "original_code_sha256": "1736375a6b2a6cd99b8a7370ab2c1ebdbc9ec55ab88cee67d3ae3a3da58fa58e",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/7195_3.json",
+      "source": "python_buggy_dataset_MisplacedReturn/7195_3.json",
+      "source_sha256": "a7262b0fa67cac2d2a10bf1c176577b0c4789a98fcad2ad0f5dc020122a9a51d",
+      "original_code_sha256": "b0ef5feaa2ac4535d7dcccd12cd01af25222944520d857c728e05ff39686b7bc",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/15214_11.json",
+      "source": "python_buggy_dataset_MisplacedReturn/15214_11.json",
+      "source_sha256": "b70b7ada2ac09c2b6a4f776d27f5e64f8eeb9bc00da2c4b8289d4d744a4f16ea",
+      "original_code_sha256": "ebe7aa4f12b59bf4fe6adea78b2fafe81a46ce478f33860e16a9e7552b38c040",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/5084_2.json",
+      "source": "python_buggy_dataset_MisplacedReturn/5084_2.json",
+      "source_sha256": "65b40b7e40f0d905212269d968fd286ff2018ce9d02f05478799f3ab8f4f9f4a",
+      "original_code_sha256": "3f37697b99802af9979764d99358d94d491da7ca4d5c4dec8bc4f868d23bc1fa",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/1911_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/1911_1.json",
+      "source_sha256": "1c13a07d7dbdce49af5c903f315231a6db8cd4ed26ceb432499898b069cefeda",
+      "original_code_sha256": "5233f240bfb89b26df571638f418a90ef9feb012a2df9dbd16fe6bbc2db5aa4c",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/17182_9.json",
+      "source": "python_buggy_dataset_MisplacedReturn/17182_9.json",
+      "source_sha256": "847e9131cd6100c934ff3290bb994c996ad16a0c14e41a0dc6b9da13182f1f07",
+      "original_code_sha256": "d3e66e623aebc1676038cc72ae5b931223fb3cb9fce49a0286c936f309475b5b",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/13720_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/13720_1.json",
+      "source_sha256": "41bf851717c83d194d7f4d4e7f60cb2e9142383e166d833ee4250a3c87e1b010",
+      "original_code_sha256": "824f0a361885ac648e4d2fd98d28a974a82f45278959c9f7e0eb31c371711a2f",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/2595_2.json",
+      "source": "python_buggy_dataset_MisplacedReturn/2595_2.json",
+      "source_sha256": "7adaedc92cf8a7be916d9267a627527908d6266a55323a7858164a155ca039f7",
+      "original_code_sha256": "2fd7864c089f261bec870f527d6d5764ae5354d19dc360c1da11bcaf1b849d9e",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "MisplacedReturn/4975_1.json",
+      "source": "python_buggy_dataset_MisplacedReturn/4975_1.json",
+      "source_sha256": "2c7814ecdc0c9e1ce4788d173742c33d6b46d1f9819d28f9018495eea153e80f",
+      "original_code_sha256": "bc2810f5ae4924670428bdf4ec630572bc70c914cfecb35a510a86d928adc8be",
+      "excluded_first5": [
+        "10299_5.json",
+        "12476_1.json",
+        "13578_4.json",
+        "16113_1.json",
+        "7746_1.json"
+      ]
+    },
+    {
+      "id": "OffByOne/13760_2.json",
+      "source": "python_buggy_dataset_OffByOne/13760_2.json",
+      "source_sha256": "8cd2ac7ac6dd42a1f71e491c150367cc8c3e0c9f685d52e7c5f286f159efdf66",
+      "original_code_sha256": "def2864d74d28cf2bb2374a2c53093ebfbd4d4fc32458de11badc924e1622646",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/8495_16.json",
+      "source": "python_buggy_dataset_OffByOne/8495_16.json",
+      "source_sha256": "19c433f06f9e7b7cf63ec7f2f56847bc4687efd7b7f66d15fdf48d4aca0973f8",
+      "original_code_sha256": "b93117d48a1b8ddce5092d9ece5cf5f310ce25787340bf9e7b2be042b1f051e7",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/8506_4.json",
+      "source": "python_buggy_dataset_OffByOne/8506_4.json",
+      "source_sha256": "442904fcfd420e8b4d75f92b67c6ff741b99df3a0b386982d044944fca60f368",
+      "original_code_sha256": "d660983af0dbac916a4746284a79b773d5ab887f48d38839b50b5b5270da0b9f",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/5594_8.json",
+      "source": "python_buggy_dataset_OffByOne/5594_8.json",
+      "source_sha256": "2498b7aa4779d5296abbb5fa14a9bfd15555989e9eff0e4444c7824af6cc7251",
+      "original_code_sha256": "034fdc2e2846b055d9dbdc858d5e83d69e567a50c3cb0f81e679d58e630bcaf8",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/12331_1.json",
+      "source": "python_buggy_dataset_OffByOne/12331_1.json",
+      "source_sha256": "d1b7109ac0a80b360d5ed598842b76499499073956aabdae84db9d755e313f57",
+      "original_code_sha256": "abe42de1b8be8789e824dba4d821180342f1deabb2b79c94752b1d2ebda2f5ec",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/18335_22.json",
+      "source": "python_buggy_dataset_OffByOne/18335_22.json",
+      "source_sha256": "5d31eda1791dc088c0fd74939b3e25ca22edea48523140654077c31721f4df9e",
+      "original_code_sha256": "b6da527d430d0c61230854ae52cba13df000c972e729f203608522b0b03bf598",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/975_14.json",
+      "source": "python_buggy_dataset_OffByOne/975_14.json",
+      "source_sha256": "d9f4612bc3a38ff2f5090601f83b6e39ccf575bfd64065b494c62078299d5f0b",
+      "original_code_sha256": "ca4b98d0a9400bc67c7bf9b8e473598d9d8bc88857d7292464cbe7b0f9b510d0",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/8544_4.json",
+      "source": "python_buggy_dataset_OffByOne/8544_4.json",
+      "source_sha256": "89795664b5593632a07194debbfb760c9c27b1221384ed562afdddeb0494047e",
+      "original_code_sha256": "38e4bc2c1cea15f3d35f4b63b48b9c305c99e7b121841723a7cc586688f7f48d",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/14206_13.json",
+      "source": "python_buggy_dataset_OffByOne/14206_13.json",
+      "source_sha256": "f1bef14668dd3fcc70b1f6963e810dfd51153ed652b574013d5bffdaa0aac91d",
+      "original_code_sha256": "a569059f892302f0d2b50f0e7915cf2b612634c7a42d0a6bd994a3c2c709dff5",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/937_28.json",
+      "source": "python_buggy_dataset_OffByOne/937_28.json",
+      "source_sha256": "dd549d0f9a4863e69152a8481fce4817a4cdb729ca1baad3761457b75c0b23f2",
+      "original_code_sha256": "6c7a5cadd58112a534c67493d34bc8507fc0033424d1cd40b8e072c6d66afc20",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/5922_37.json",
+      "source": "python_buggy_dataset_OffByOne/5922_37.json",
+      "source_sha256": "51d0d955265119fbcc68608f6df5f7672a1947aa5d9e88c2e1b6c2424dbbac77",
+      "original_code_sha256": "af30b828d97bddd8bfacdb130e03ff9b6bea94352d75b2549f9c48d176c9deef",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/5059_6.json",
+      "source": "python_buggy_dataset_OffByOne/5059_6.json",
+      "source_sha256": "d14821e024c3704d6756fe27d06ba80bfc9b8ee7054e583e2589f0a6892c5cc8",
+      "original_code_sha256": "d5483ecf9b3ef4a1c8bf545572370d468f3791c185665a5b665d2380cd6ec5e0",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/17154_20.json",
+      "source": "python_buggy_dataset_OffByOne/17154_20.json",
+      "source_sha256": "40e9fa936c992623b3906f49280e2c80c3acd37984411f8ab5417f046f2fb799",
+      "original_code_sha256": "b1dd052b4ac94065a4f1b671d0b0fd89e4d6df7d4f9904fc70ed6ff707355840",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/15029_35.json",
+      "source": "python_buggy_dataset_OffByOne/15029_35.json",
+      "source_sha256": "68b036c729e01e4c1ca0220da551537d97347f4ca078ed93b7b52b3fb2b3fc0b",
+      "original_code_sha256": "1b96acd8bfd596df06f5b0d815d58b712003fce8bfe65d1464813d193c6ad888",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/2559_11.json",
+      "source": "python_buggy_dataset_OffByOne/2559_11.json",
+      "source_sha256": "2497c37065538903b12861a56749204a5c0e40223576faa69366615b93e75b6b",
+      "original_code_sha256": "f0b4a5203f9202d7c9db7214b0e312c93e59762498024b21e91ca7ac80625f50",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/17154_45.json",
+      "source": "python_buggy_dataset_OffByOne/17154_45.json",
+      "source_sha256": "ba4f0ceb427a3048646a760f7bc7a81153f663ee21b99605e4583a87aa66640f",
+      "original_code_sha256": "6f34d2a1d851152a4d725d201d0460aabafa6f6c363fc69ed31b32594d542397",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/14811_3.json",
+      "source": "python_buggy_dataset_OffByOne/14811_3.json",
+      "source_sha256": "a57ae7332d752c8830f4ad2b99b7842c519eda59ab31106e983a24fed251525c",
+      "original_code_sha256": "41460f39cda82a0781b1644a8bec1683b79f6d7406985b2f7d3ee68569712e62",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/1409_3.json",
+      "source": "python_buggy_dataset_OffByOne/1409_3.json",
+      "source_sha256": "59b32666d8ea2152dcb1ba76bde691dd56d022882654f590a61decb1c0fa8cab",
+      "original_code_sha256": "e1b042e64f04517a977a1744d72b0fa0b424822d49355bfb61603cd05f7c819e",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/6668_24.json",
+      "source": "python_buggy_dataset_OffByOne/6668_24.json",
+      "source_sha256": "beb7798b6b6d9de5676808e8ffecbc1858228d720f156d245341c01ea6e65658",
+      "original_code_sha256": "ebe313f5fd022c27ff92cc09086c67c59b4ed5dea1d15ae995a0c706b369333a",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/15244_4.json",
+      "source": "python_buggy_dataset_OffByOne/15244_4.json",
+      "source_sha256": "d6496cfa212dbad8ef47f76f4bb3dba2eb7315c4acfae81919da1b0277827a51",
+      "original_code_sha256": "202ad1c5e6cd176aa13b5200820e85584b05b8ad4a013175928b8d44748c5cbc",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/17182_2.json",
+      "source": "python_buggy_dataset_OffByOne/17182_2.json",
+      "source_sha256": "c4be5af788cd1737274501ddd8ee992a1666f67ba4e703ddfb070191b856887f",
+      "original_code_sha256": "c6a59efab0eae85408767549bc4e141034f7d858daf18960db0b5bb4db550d94",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/11027_2.json",
+      "source": "python_buggy_dataset_OffByOne/11027_2.json",
+      "source_sha256": "788db0b7bf121b59f2bccbb70c5a955a79c0daeae9f7e589069a25601b02609b",
+      "original_code_sha256": "8b2960c1842b5fcfb8d7936adf744739afec23fad485768f94917bc1033bd270",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/16486_2.json",
+      "source": "python_buggy_dataset_OffByOne/16486_2.json",
+      "source_sha256": "2ce7417117d5ea76c99517cbeb50bb755e0703529bce15645606933066192d8c",
+      "original_code_sha256": "444e47ce9cc0189bc74d0f662056a7c28e1b34b152e28fca63007e03a2ac5d9b",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/504_1.json",
+      "source": "python_buggy_dataset_OffByOne/504_1.json",
+      "source_sha256": "9911c10d03f40c1b8382c1b68266f4c5092c5b61e6fe94b51e5924c58f4e2364",
+      "original_code_sha256": "234c1b2f45c69727a3a3eb0f749706bb2d08c745e7f554948f1c35762a29d73f",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/29_5.json",
+      "source": "python_buggy_dataset_OffByOne/29_5.json",
+      "source_sha256": "7d4501d4346cf09bb1720a5974fd9f584802b61acaa2f8103e4062816a900032",
+      "original_code_sha256": "6ae3962f7561d6f66567e5a77d132b715f943d4b8d4b885c0df97e2ff03b0677",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/14206_15.json",
+      "source": "python_buggy_dataset_OffByOne/14206_15.json",
+      "source_sha256": "4c3fadb3e8a24bdfc7410c4c0354d876ee69d179c7b362ed753956f3a945d161",
+      "original_code_sha256": "5dea6801cbf8ccf496f56d9f9c497d3404dffaad58b88a80a84e32dc5fef6b2d",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/12563_1.json",
+      "source": "python_buggy_dataset_OffByOne/12563_1.json",
+      "source_sha256": "67093ed7d07335ea9e8c33392c8384f469e4f4bae403d857d94368147eddd9ab",
+      "original_code_sha256": "007fe2304146ea8b44ec09fd5937ea12f86a2143bc4f7dc8cfa497d431aad478",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/6668_4.json",
+      "source": "python_buggy_dataset_OffByOne/6668_4.json",
+      "source_sha256": "3cdba4dfcdaed89c99e24ccbab64b8a4addfe65a60cf74ca908c31bf7718f7db",
+      "original_code_sha256": "070a5590eca179656f00d8654293efc2bb56789a5388154c807cdbca823a3418",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/17482_9.json",
+      "source": "python_buggy_dataset_OffByOne/17482_9.json",
+      "source_sha256": "857e94eacacac35916c9913ac291561875caa67c8418b22b9d074c99b335e9e2",
+      "original_code_sha256": "7bdd11fc18fde2f63ac4c19d9e2b64637b0375a10d8f6d85fdee539d39f8a3dd",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/1210_1.json",
+      "source": "python_buggy_dataset_OffByOne/1210_1.json",
+      "source_sha256": "4853eee88971cf70a0817d291b5230106d4d13de7c8682e64e98f76d3c682fc7",
+      "original_code_sha256": "393a0208ec3f2c73f27cdf6a81e65e2fe4e7730acf2524772356dd168c624e83",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/15669_28.json",
+      "source": "python_buggy_dataset_OffByOne/15669_28.json",
+      "source_sha256": "babd10e97d3c9f4b958644b06ba334e59fd018d4783a785ddd3d8de8c7b5f0da",
+      "original_code_sha256": "3925d2421708cd0f6599fcfce74e51f1e4654f0c39d37b5a04cde4818bd1ba3e",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OffByOne/15029_36.json",
+      "source": "python_buggy_dataset_OffByOne/15029_36.json",
+      "source_sha256": "b4c91e7256f2f79224bba5d5242f9502b8909fa93ec47c5b3679475af890a507",
+      "original_code_sha256": "d5ebb05f5d315513efc80f3a17b6a7a284163a11c99e956a9d04e4c995b5571b",
+      "excluded_first5": [
+        "10680_1.json",
+        "18335_18.json",
+        "18335_7.json",
+        "2911_3.json",
+        "354_9.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15244_33.json",
+      "source": "python_buggy_dataset_OperatorSwap/15244_33.json",
+      "source_sha256": "cfaeab08100fbea0dd95ac350cd53498b98a942c506322020c8b9ff55a35aca7",
+      "original_code_sha256": "a872d2bce7e8a81ddbbf5315d1a769fc428503a8583539f024c0c86a0166d7a9",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/12395_3.json",
+      "source": "python_buggy_dataset_OperatorSwap/12395_3.json",
+      "source_sha256": "eed9718406125ff750a18e641a14d226818765f5a3a840109c46b37dc7fd57ed",
+      "original_code_sha256": "df706937bc435caeff20da969a23e54eb08ab36d2a7be9aec5dab6a5c481a9e9",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15244_52.json",
+      "source": "python_buggy_dataset_OperatorSwap/15244_52.json",
+      "source_sha256": "6d9fc6c947e1c53842bac54e33038bd057075005582a1146438b35802b90a9b2",
+      "original_code_sha256": "af01ae305aee6b6dfea85ffa5a1231bc80f6a3d5eae657862e2113a3879b219b",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/4853_1.json",
+      "source": "python_buggy_dataset_OperatorSwap/4853_1.json",
+      "source_sha256": "2a07bce09d39472320f46617efa378cb0feab4408df5bfcb69afb86667d4e34a",
+      "original_code_sha256": "6b4f5ae18480932cd32fc2cbf9b5a13fa5850e765ad738de8b9635f59586d977",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/9100_2.json",
+      "source": "python_buggy_dataset_OperatorSwap/9100_2.json",
+      "source_sha256": "11448b6e81ffa8b167e0ed3b9b2f3e1ab29f58f012b1ff3333690cb17a886eed",
+      "original_code_sha256": "af4bd334f7d3d1dc158d9b385096346085588578f7d4dd031cc51a9a02af9bd5",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15244_60.json",
+      "source": "python_buggy_dataset_OperatorSwap/15244_60.json",
+      "source_sha256": "11a96d2c56cb3705e7396848f3dcdb8ab0d027152591c091c3c44c682651eda2",
+      "original_code_sha256": "7f94e2d8be2ad895312c07ccf82bd7acbc1e61c10bf072fcac93923b33a0ec6c",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/489_1.json",
+      "source": "python_buggy_dataset_OperatorSwap/489_1.json",
+      "source_sha256": "cace893c9a322867b1a8ab0930b2fe636c6eaaebf20276881728cba0329c6ee4",
+      "original_code_sha256": "c0be0bdf4bab4be80489b47461827ca2f1b4d22c178b1bb40704285f1d23fe09",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/2503_8.json",
+      "source": "python_buggy_dataset_OperatorSwap/2503_8.json",
+      "source_sha256": "140bfe4100afe16d1a1f1cee3980663c20ddbed98f293ee318858e7a24f507c5",
+      "original_code_sha256": "ec55378400a6cd5f1d537d78f1c3c45b47b857bb42bad42a3c76427c5cd03069",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/4853_2.json",
+      "source": "python_buggy_dataset_OperatorSwap/4853_2.json",
+      "source_sha256": "21b5aea6474bc4b07e3b8274e18f85ae59d598a61e8d6e24366cc1b44a64bfa9",
+      "original_code_sha256": "04341552c18dacd98fca3f64d7bed55dcbfb0a35f4cc53449cf2bb963adcfb0a",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/13240_57.json",
+      "source": "python_buggy_dataset_OperatorSwap/13240_57.json",
+      "source_sha256": "e7ad1a8dc9c9156faa7ef2f1ced01e84b1f22ca12548d59b7591c16bfa1698f8",
+      "original_code_sha256": "97a976038fe1de81c732ab5df91fa7c7c883697e95990c681fe38dd2e650825f",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/1911_29.json",
+      "source": "python_buggy_dataset_OperatorSwap/1911_29.json",
+      "source_sha256": "199f2aaaaa13adaec121ad2021c3f9eeeb700775cac6a49f849fd54af4ddb7aa",
+      "original_code_sha256": "b99177ee4722ce1774dff436f6df339ed45ff649c526b5c72c6ec46e74dc2d98",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/8150_22.json",
+      "source": "python_buggy_dataset_OperatorSwap/8150_22.json",
+      "source_sha256": "f33e5425f641b7055ffd7f65a80e06879d20935621223c80ac0d5dad38936ebe",
+      "original_code_sha256": "99d2f530035dcd47e5e9e6b55d387c60a58906f2ff725529334e8edfd8627180",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15244_53.json",
+      "source": "python_buggy_dataset_OperatorSwap/15244_53.json",
+      "source_sha256": "da96870dc364dbb604ecad387edfa5ec821f15232850022a937d7af4350eb57e",
+      "original_code_sha256": "4dd62cee34672d65fef13fd9e505807f302b9a889a6551b5f2fe8434b8eee0ea",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/18149_3.json",
+      "source": "python_buggy_dataset_OperatorSwap/18149_3.json",
+      "source_sha256": "1a15b98c9135cbed49a58e0288eea42c1aff9e6b5efdc6e1d381c51dc714d30a",
+      "original_code_sha256": "44a2a795c7f07318c2509519a2b835d209424c073bade5d572e860c571e15a88",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15244_16.json",
+      "source": "python_buggy_dataset_OperatorSwap/15244_16.json",
+      "source_sha256": "f451a17325b505b4b25201fd8e32a9070dea1ca78ed8a3ea0f29d7ce04191555",
+      "original_code_sha256": "e1439a2b9fe21f2bf8fa350ae931f5506af9e64d08e2fbfe668dfa576301c247",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/13587_1.json",
+      "source": "python_buggy_dataset_OperatorSwap/13587_1.json",
+      "source_sha256": "ce7bd7b005a0942f2b8504be4d8586671f3c9e00025e097e3905f1fa4162eed6",
+      "original_code_sha256": "aa56a19c7a8f5427d4bdb520ceaa51ed7a72f63d32fcbb5590db593450e187e8",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15598_4.json",
+      "source": "python_buggy_dataset_OperatorSwap/15598_4.json",
+      "source_sha256": "105f9d76401204699c103304bbe084d1eaa5caf168c9368e41df26e00b985c60",
+      "original_code_sha256": "c222ab2d971b595e8bafa9e859a19cd390a8cac06a7e4211c8a282b2980b6b9b",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/810_5.json",
+      "source": "python_buggy_dataset_OperatorSwap/810_5.json",
+      "source_sha256": "f1423973ebdd3516988979611c8fcd26db5c96b0075b42f7e2142ecfe58e6178",
+      "original_code_sha256": "5edb426da46530ff23867a368b07e6d307cdffcb6b4d31a8e592f165fc5c3f79",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/14914_1.json",
+      "source": "python_buggy_dataset_OperatorSwap/14914_1.json",
+      "source_sha256": "9e916111fa3b79cefabd674a5929da78930be19720c960303784b1e09dd974d4",
+      "original_code_sha256": "4c007ce20e7ec57adde2f236860632be4a96ff55cfa83e84e2a950fccf92ed0d",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/12375_38.json",
+      "source": "python_buggy_dataset_OperatorSwap/12375_38.json",
+      "source_sha256": "6fbbf70433a654327128069af43e01096be358f279c2f4a1f59bb248bdc322de",
+      "original_code_sha256": "93f5c4a4d3404a3737b71b5cd2a2c7e61f88f1092f011edaeb34d2ae2de23550",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/2827_11.json",
+      "source": "python_buggy_dataset_OperatorSwap/2827_11.json",
+      "source_sha256": "ec6ff62e442179c4de18bcccc87740f4832d7a657ee7c931d5e88ea69de26384",
+      "original_code_sha256": "ef43ba9a9a5e7eb092f6fa4e6bbd756d0cdd98bd2548f19d1ea42502a1218e28",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/13587_2.json",
+      "source": "python_buggy_dataset_OperatorSwap/13587_2.json",
+      "source_sha256": "f72098790c42ca7a42089791be6082965266d625e6928c178a4a82c85796177a",
+      "original_code_sha256": "b6d64b1c63f242306f74d5538447f18c76d41ef25c75b6978015096e1ccac754",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/1911_39.json",
+      "source": "python_buggy_dataset_OperatorSwap/1911_39.json",
+      "source_sha256": "b7c7a2f35e065e620a4545066337a7a07f16194f95937f3902184938bb5f3276",
+      "original_code_sha256": "8e05aa3eb72353390376050c53c6da519f6c1df24c9ec0d343167ae278117191",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/15244_18.json",
+      "source": "python_buggy_dataset_OperatorSwap/15244_18.json",
+      "source_sha256": "42f596ba39243f2e0b9e2716d181626174cfe85568a34663d8e59294e3bc9ff4",
+      "original_code_sha256": "7d928f002b4d3af812768d3fd01ef4790edb9bb39b5ef80ceefd0c3a4c6fad1b",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/2225_12.json",
+      "source": "python_buggy_dataset_OperatorSwap/2225_12.json",
+      "source_sha256": "8aa40b08f2daa011d04bc5c42e2b6fc0df1bf1f8f853f30f6f84e7d68e9108fb",
+      "original_code_sha256": "a480ab4c8860e6f2165d0b59e2d998cfab73d7aeaa846d77b3798cba9eb6d8ec",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/13902_27.json",
+      "source": "python_buggy_dataset_OperatorSwap/13902_27.json",
+      "source_sha256": "f64326f1e943e7f583103062069f0559236edc282741608cb9ea8375206fb9ea",
+      "original_code_sha256": "5329c41d82f31c0265c2b13b674a30b06d7b8c6358852b8d428d46c1b300823c",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/16212_4.json",
+      "source": "python_buggy_dataset_OperatorSwap/16212_4.json",
+      "source_sha256": "a36152fd1b472b46fd11593331da90841f7a97fab2903b1ed33e7d1c049ddbea",
+      "original_code_sha256": "8249397561e50ef241678d9801ec88fe087bbbffa6fc56d6796f408e60123238",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/11835_46.json",
+      "source": "python_buggy_dataset_OperatorSwap/11835_46.json",
+      "source_sha256": "d473f8da977f92f6aedbeb8848d0df9b11d3d068f5eb95ae39673a6100737ee4",
+      "original_code_sha256": "2d78228d691667f4863009de5d85a5c56cf538092e3ec345e8fc506d0b7d2d25",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/5049_4.json",
+      "source": "python_buggy_dataset_OperatorSwap/5049_4.json",
+      "source_sha256": "6e69488735f017a90cac572606761a19b44a6a24d1a629a155e84cda2026d24b",
+      "original_code_sha256": "d9186432486b576528625f71051a8a3cac694087ddd1a95db33c6ef6c52434ed",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/12969_2.json",
+      "source": "python_buggy_dataset_OperatorSwap/12969_2.json",
+      "source_sha256": "e179cc2609054b4bca9c0d3a92f2d87a0a214ef4b59fb1ab8d6db9d51a471d67",
+      "original_code_sha256": "3905539e2336a8a1e46aec3cb0fd5702f0b43456aaa2e9fa649e082ced372e4a",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/13240_33.json",
+      "source": "python_buggy_dataset_OperatorSwap/13240_33.json",
+      "source_sha256": "1f77c11833ac5cd6250dfa3dfc414818a08e8c97b0416945d7880c3e28992d10",
+      "original_code_sha256": "e4ca4a6f178458b76fc5cc5df5612ea4a3f7d15300bf47b9994763c8d2b001d8",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    },
+    {
+      "id": "OperatorSwap/343_12.json",
+      "source": "python_buggy_dataset_OperatorSwap/343_12.json",
+      "source_sha256": "2724cb1c33fd3f4ca8a3ce89be0cc2e92efe91dbe0f942a4a690723dc5bc57b7",
+      "original_code_sha256": "f120d6b35b9ebeb36a1b37135caad727557226e10b0b3a3d42d052f56896667f",
+      "excluded_first5": [
+        "12969_13.json",
+        "15409_2.json",
+        "16446_1.json",
+        "17071_9.json",
+        "6218_4.json"
+      ]
+    }
+  ],
+  "structural_exclusions": [
+    {
+      "fault": "BooleanLogic",
+      "path": "10737_2.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "BooleanLogic",
+      "path": "15985_1.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "BooleanLogic",
+      "path": "10594_1.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "BooleanLogic",
+      "path": "16318_1.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "BooleanLogic",
+      "path": "3474_2.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "BooleanLogic",
+      "path": "17504_1.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "12148_9.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "11055_1.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "14550_1.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "10686_27.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "2924_22.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "10686_42.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "12216_3.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "10686_16.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "12216_41.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "3005_1.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "1973_6.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "13153_4.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "2557_10.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "2417_12.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "12852_11.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "2557_2.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "7321_1.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "2924_27.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "12852_17.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "MisplacedReturn",
+      "path": "9941_10.json",
+      "reason": "parse_or_tokenization_failure"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "16258_64.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "16258_50.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "3404_12.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "14734_2.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "14734_9.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "13403_11.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "10471_6.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OffByOne",
+      "path": "15669_22.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "5685_23.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "5679_20.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "15734_8.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "1099_39.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "468_3.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "17182_9.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "203_1.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "15764_2.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "8821_7.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "1099_53.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "11854_4.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "16501_5.json",
+      "reason": "labeled_line_without_significant_token"
+    },
+    {
+      "fault": "OperatorSwap",
+      "path": "16258_12.json",
+      "reason": "labeled_line_without_significant_token"
+    }
+  ]
+}
